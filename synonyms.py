@@ -178,7 +178,6 @@ and indicates that the correct answer is “cat”'''
         correct_answer = parts[1]
         choices = parts[2:]
         
-        # 使用 most_similar_word 进行预测
         guess = most_similar_word(word, choices, semantic_descriptors, similarity_fn)
         
         if guess == correct_answer:
