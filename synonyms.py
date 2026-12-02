@@ -18,9 +18,6 @@ def norm(vec: dict[str, int]) -> float:
 
     return math.sqrt(sum_of_squares)
 
-def increase(vec: dict[str, int], idx: str, value: int = 1) -> None:
-    vec[idx] = vec.get(idx, 0) + value
-
 def get_cumulative_keys(vec1: dict[str, int], vec2: dict[str, int], all = False) -> set:
     keys1 = set(vec1.keys())
     keys2 = set(vec2.keys())
